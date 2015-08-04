@@ -1,4 +1,4 @@
-Ajax
+# Ajax
 
 Ajax是Asynchronous JavaScript and XML的縮寫，是一種不需要重新整理頁面，透過JavaScript來與伺服器交換資料、更新網頁內容的技術。目的在於改善使用者的操作介面，提昇流暢度。它主要是透過瀏覽器提供的XMLHttpRequestObject來達成，不過因為跨瀏覽器的困難度，大多數人們會選擇使用JavaScript Library來處理Ajax，例如JQuery、YUI等。雖然Ajax的縮寫中包括XML，但是實務上並不一定要用XML格式，事實上也已經很少人使用XML當作傳輸的格式了。總歸來說，依照Ajax使用的格式分類，有三種方式：
 
@@ -24,7 +24,7 @@ link_to 'Remove', event_path(1), :method => :delete
 <a rel="nofollow" data-method="delete" class="delete" href="/events/1">Remove</a>
 
 Unobtrusive也就是將JavaScript程式與HTML完全分開了。
-第一種方式：替換 HTML 片段
+## 第一種方式：替換 HTML 片段
 
 編輯 app/views/events/index.html.erb 最下方加入：
 
@@ -43,7 +43,7 @@ Unobtrusive也就是將JavaScript程式與HTML完全分開了。
     });
 </script>
 
-第二種方式：使用 JavaScript 腳本
+## 第二種方式：使用 JavaScript 腳本
 
 編輯 app/views/events/index.html.erb，在迴圈中間加入
 
@@ -69,7 +69,7 @@ escape_javascript()可以縮寫為j()。
 
     j()是Rails 3.1之後版本才有
 
-第三種方式：使用 JSON 資料格式
+## 第三種方式：使用 JSON 資料格式
 
 JavaScript Object Notation(JSON)是一種源自JavaScript的資料格式，是目前Web應用程式之間的準標準資料交換格式，在Rails之中，每個物件都有to_json方法可以很方便的轉換資料格式。 (TODO)
 
